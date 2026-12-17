@@ -1,4 +1,3 @@
-
 # Intrusion Detection and Log Analysis Using Snort & Splunk 🛡️
 
 ## 📌 Project Overview
@@ -38,10 +37,15 @@ Key rules include:
 
 ### 3. Attack Simulation & Results
 
-The lab environment was rigorously tested using two isolated Virtual Machines:
+The lab was tested with two isolated virtual machines, an Ubuntu sensor and a Kali attacker:
 
 * **ICMP Flood:** Simulated using `ping -c 4 8.8.8.8`. Snort successfully captured the traffic and generated a Priority 0 `ICMP Ping Detected` alert in under 1 second.
 * **Port Scanning:** Simulated using `nmap -p 22 <target_ip>`. The system successfully detected the TCP SYN packets and generated a `Potential SSH Scan Detected` alert.
+
+## 📄 Repository Contents
+
+* `docs/Cyber Project.pdf`: the full project report, with setup steps, screenshots and results.
+* `docs/Instructions.odt`: setup instructions for the lab.
 
 ## 🔮 Future Enhancements
 
